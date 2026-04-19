@@ -4,11 +4,6 @@ UF2: Processos y fils
 
 # 09 - Sopar dels filòsofs (amb Lock)
 
-## Concepte clau  
-Simulem el problema dels **filòsofs que mengen i pensen**. Per menjar, necessiten dues forquilles, però aquestes són compartides, cosa que pot generar **condicions de carrera** o **deadlocks**.  
-
-Per evitar bloquejos i garantir una sincronització correcta, utilitzem **ReentrantLock**, una classe de Java que permet exclusions mútues en recursos compartits.  
-
 ## Classes  
 
  **1 - Forquilla**: Conté un `ReentrantLock` per gestionar-ne l'ús exclusiu.  
@@ -20,11 +15,6 @@ Per evitar bloquejos i garantir una sincronització correcta, utilitzem **Reentr
 
 
 # 11 - El barber Mandrós
-
-## Concepte clau  
-Simulem el problema clàssic del **barber mandrós**, on un barber dorm fins que arriba un client. Si hi ha clients, els atén un per un, i quan la barberia es buida, torna a dormir. La barberia té un nombre limitat de cadires per a l'espera, i els clients que troben la barberia plena se'n van.  
-
-Per gestionar la concurrència i la sincronització dels fils, utilitzem **synchronized** i l'objecte de sincronització `condBarber` per coordinar el barber i els clients. Això evita **condicions de carrera** i garanteix que el barber no treballi si no hi ha clients esperant.
 
 ## Classes  
 
